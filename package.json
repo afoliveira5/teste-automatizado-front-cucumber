@@ -1,0 +1,35 @@
+{
+  "name": "teste-automatizado-front-cucumber",
+  "version": "1.0.0",
+  "description": "Automação Playwright FRONT + Gherkin/Cucumber — treinaQA",
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "bddgen": "bddgen",
+    "test:e2e": "bddgen && playwright test --project=treinaqa",
+    "test:e2e:headed": "bddgen && playwright test --headed --workers=1 --project=treinaqa",
+    "test:e2e:debug": "bddgen && playwright test --debug --workers=1 --project=treinaqa",
+    "test:e2e:sucesso": "bddgen && playwright test --project=treinaqa --grep @sucesso",
+    "test:e2e:erro": "bddgen && playwright test --project=treinaqa --grep @erro",
+    "test:e2e:login": "bddgen && playwright test --project=treinaqa --grep @login",
+    "test:e2e:cadastro": "bddgen && playwright test --project=treinaqa --grep @cadastro",
+    "test:e2e:esqueci-senha": "bddgen && playwright test --project=treinaqa --grep @esqueci-senha",
+    "test:e2e:atualizar-dados": "bddgen && playwright test --project=treinaqa --grep @atualizar-dados",
+    "test:e2e:excluir": "bddgen && playwright test --project=treinaqa --grep @excluir",
+    "test:e2e:ui": "bddgen && playwright test --ui --headed --project=treinaqa",
+    "test:e2e:report": "playwright show-report",
+    "lint": "eslint --fix . && prettier --write --log-level warn .",
+    "lint:check": "eslint . && prettier --check --log-level warn ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^22.13.10",
+    "eslint": "^10.0.3",
+    "globals": "^17.4.0",
+    "playwright-bdd": "^9.2.0",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.26.1"
+  }
+}

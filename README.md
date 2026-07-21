@@ -72,4 +72,6 @@ Features:
 - `cadastro.feature` — sucesso + e-mail duplicado + outline de validações
 - `esqueci-senha.feature` — sucesso + erro
 - `atualizar-dados.feature` — sucesso + mesmas validações do cadastro (sem CPF/senha)
-- `excluir.feature` — sucesso (exclui usuário novo) + cancelar
+- `deletar-usuario.feature` — sucesso (exclui usuário novo) + cancelar
+
+Por fluxo também: `npm run test:e2e:excluir`

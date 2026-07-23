@@ -4,7 +4,65 @@ Automação **Playwright FRONT** do **treinaQA** com **Gherkin / Cucumber** (`pl
 
 Repositório: https://github.com/afoliveira5/teste-automatizado-front-cucumber
 
-App treinaQA (host): https://github.com/afoliveira5/testes-automatizados-local
+App treinaQA (host web): https://github.com/afoliveira5/testes-automatizados-local
+
+App treinaQA **Android (APK)** + automação mobile:  
+https://github.com/afoliveira5/robot_automacao_front_mobile (`pasta treinaqa-android/`)
+
+---
+
+## App Android treinaQA (APK)
+
+Além do site web (`localhost:3000`), existe o **APK nativo** do treinaQA para treinar automação no celular (Appium / Robot).
+
+O código do app está no repositório de automação mobile:
+
+| Item | Valor |
+|------|--------|
+| Repositório | https://github.com/afoliveira5/robot_automacao_front_mobile |
+| Pasta do app | `treinaqa-android/` |
+| Package | `com.treinaqa.app` |
+| Guia completo | [treinaqa-android/README.md](https://github.com/afoliveira5/robot_automacao_front_mobile/blob/main/treinaqa-android/README.md) |
+
+### O que você precisa para ter o APK no celular
+
+1. **Android Studio** — [download](https://developer.android.com/studio) (SDK + Java inclusos)
+2. **Celular Android** com cabo USB e **Depuração USB** ligada  
+   (`Configurações → Opções do desenvolvedor → Depuração USB`)
+3. Clonar o repositório mobile:
+
+```bash
+git clone https://github.com/afoliveira5/robot_automacao_front_mobile.git
+cd robot_automacao_front_mobile
+```
+
+4. Gerar o APK (escolha uma opção):
+
+**Android Studio (mais simples)**  
+- Abra a pasta `treinaqa-android` no Android Studio  
+- Aguarde o Gradle Sync  
+- Menu **Build → Build Bundle(s) / APK(s) → Build APK(s)**  
+- Saída: `treinaqa-android/app/build/outputs/apk/debug/app-debug.apk`
+
+**Linha de comando (Windows)**
+
+```bat
+cd treinaqa-android
+set JAVA_HOME=C:\Program Files\Android\Android Studio\jbr
+gradlew.bat assembleDebug
+```
+
+5. Conectar o celular e instalar:
+
+```bat
+adb devices
+adb install -r treinaqa-android\app\build\outputs\apk\debug\app-debug.apk
+```
+
+6. Abrir o app **treinaQA** no aparelho.  
+   Login seed: `teste@gmail.com` / `Test@mobi2024`
+
+> Este repositório Cucumber testa o **front web**. O APK e a automação mobile ficam no repositório `robot_automacao_front_mobile`.
 
 ---
 
